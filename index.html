@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free online scientific calculator for everyone.">
+    <title>Global Scientific Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+	<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111827">
+</head>
+<body>
+
+     <div class="calculator">
+	 <div class="history">
+    <h2>Calculation History</h2>
+    <ul id="historyList"></ul>
+    <button onclick="clearHistory()">Clear History</button>
+</div>
+        <h1>Scientific Calculator</h1>
+
+        <input type="text" id="display" placeholder="0" readonly>
+
+        <div class="buttons">
+		    
+<button onclick="scientific('sin')">sin</button>
+<button onclick="scientific('cos')">cos</button>
+<button onclick="scientific('tan')">tan</button>
+<button onclick="scientific('sqrt')">√</button>
+
+<button onclick="scientific('square')">x²</button>
+<button onclick="scientific('power')">xʸ</button>
+<button onclick="scientific('log')">log</button>
+<button onclick="scientific('ln')">ln</button>
+
+<button onclick="appendValue('Math.PI')">π</button>
+<button onclick="appendValue('(')">(</button>
+<button onclick="appendValue(')')">)</button>
+<button onclick="scientific('factorial')">n!</button>
+
+            <button onclick="clearDisplay()">AC</button>
+            <button onclick="deleteLast()">DEL</button>
+            <button onclick="appendValue('%')">%</button>
+            <button onclick="appendValue('/')">÷</button>
+
+            <button onclick="appendValue('7')">7</button>
+            <button onclick="appendValue('8')">8</button>
+            <button onclick="appendValue('9')">9</button>
+            <button onclick="appendValue('*')">×</button>
+
+            <button onclick="appendValue('4')">4</button>
+            <button onclick="appendValue('5')">5</button>
+            <button onclick="appendValue('6')">6</button>
+            <button onclick="appendValue('-')">−</button>
+
+            <button onclick="appendValue('1')">1</button>
+            <button onclick="appendValue('2')">2</button>
+            <button onclick="appendValue('3')">3</button>
+            <button onclick="appendValue('+')">+</button>
+
+            <button onclick="appendValue('0')">0</button>
+            <button onclick="appendValue('.')">.</button>
+            <button onclick="calculate()">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
