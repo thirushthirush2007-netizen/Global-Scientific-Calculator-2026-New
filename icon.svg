@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 512 512">
+  <rect width="512" height="512"
+        rx="100" fill="#111827"/>
+  <rect x="95" y="65" width="322" height="382"
+        rx="35" fill="#263449"
+        stroke="#b99445" stroke-width="12"/>
+  <rect x="125" y="95" width="262" height="85"
+        rx="15" fill="#080d18"/>
+  <text x="350" y="155" text-anchor="end"
+        font-size="52" fill="#e8c66a">123</text>
+  <g fill="#e8c66a">
+    <circle cx="165" cy="245" r="25"/>
+    <circle cx="256" cy="245" r="25"/>
+    <circle cx="347" cy="245" r="25"/>
+    <circle cx="165" cy="330" r="25"/>
+    <circle cx="256" cy="330" r="25"/>
+    <circle cx="347" cy="330" r="25"/>
+  </g>
+  <text x="256" y="420" text-anchor="middle"
+        font-size="55" font-weight="bold"
+        fill="#e8c66a">SCI</text>
+</svg>
